@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Description>Client for RemoteCanvas: draw on the screen of an M5Stack device over WiFi.</Description>
+  </PropertyGroup>
+
+</Project>
